@@ -1,0 +1,26 @@
+font-size = 10
+window-padding-x = 8
+window-padding-y = 8
+font-family = JetBrainsMono Nerd Font
+font-family-bold-italic = auto
+background = #171717
+foreground = #949494
+cursor-color = #ffffff
+selection-foreground = #171717
+selection-background = #949494
+palette = 0=#1f1f1f
+palette = 1=#ff4747
+palette = 2=#6aff6a
+palette = 3=#ffdb58
+palette = 4=#6baeff
+palette = 5=#ff64ff
+palette = 6=#4ed9ff
+palette = 7=#ff4747
+palette = 8=#e2e2e2
+palette = 9=#ff256a
+palette = 10=#4cff90
+palette = 11=#ffdb58
+palette = 12=#72aaff
+palette = 13=#ff80ff
+palette = 14=#4ed9ff
+palette = 15=#ffffff

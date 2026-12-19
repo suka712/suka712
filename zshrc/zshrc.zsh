@@ -9,8 +9,9 @@ export NVM_DIR="$HOME/.nvm"
 # Aliases
 # ----------------------------------------------------
 alias pn='pnpm'
+alias zed="zeditor"
 # ----------------------------------------------------
-# Custom prompt: khiem@arx ~ ❯ 
+# Custom prompt: khiem@arx ~ ❯
 # ----------------------------------------------------
 PROMPT='%F{9}%n%f@%F{cyan}%m %F{default}%~%f %F{cyan}❯%f '
 # ----------------------------------------------------
@@ -74,3 +75,4 @@ for ((i=1; i<=num_lines; i++)); do
   print -P "%F{${colors[$color_idx]}}${lines[$i]}%"
   sleep 0.05
 done
+export PATH="$HOME/.local/bin:$PATH"

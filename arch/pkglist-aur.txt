@@ -1,0 +1,5 @@
+brave-bin
+grimblast-git
+kvantum-theme-catppuccin-git
+tofi
+wlogout
