@@ -1,6 +1,6 @@
 ### Hey, I'm Khiem 🍉
 
-RA 🇹🇼 SWE 🇳🇴 I hike and camp too 🇨🇳🇹🇼🇰🇷🇻🇳🇹🇭.
+RA 🇹🇼 SWE 🇳🇴 I hike n camp too 🇨🇳🇹🇼🇰🇷🇻🇳🇹🇭.
 
 See where I'm at, what I'm bumping and what I'm up to: [sukaseven.com](https://sukaseven.com/dev).
 
