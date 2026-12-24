@@ -8,7 +8,7 @@ See where I'm at, what I'm bumping and what I'm up to: [sukaseven.com](https://s
 
 🍉 Currently building for **500 users** with friends:
 
-[Caphne.co](https://caphne.co) - Studybuddy finder in Saigon - 400 users and growing.
+[Caphene.space](https://caphne.co) - Studybuddy finder in Saigon - 400 users and growing.
 
 [KatanaID.com](https://katanaid.com) - Blazingly fast and free Normalization & Categorization API.
 
